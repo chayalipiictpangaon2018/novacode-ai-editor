@@ -1,0 +1,9 @@
+
+{
+  "name": "NovaCode AI Editor",
+  "description": "A high-performance, AI-integrated code editor with multi-file support, terminal simulation, and deep Gemini AI capabilities for refactoring, debugging, and explaining code.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
